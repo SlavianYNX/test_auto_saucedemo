@@ -25,8 +25,8 @@ class LoginPage(BasePage):
         self.send_to_field(AuthLocators.PASSWORD_INPUT, "")
         self.click_button(AuthLocators.LOGIN_BUTTON)
         
-    def login_glith_user(self):
-        self.send_to_field(AuthLocators.USERNAME_INPUT, DataUser.glith_user)
+    def login_glitch_user(self):
+        self.send_to_field(AuthLocators.USERNAME_INPUT, DataUser.glitch_user)
         self.send_to_field(AuthLocators.PASSWORD_INPUT, DataUser.password)
         self.click_button(AuthLocators.LOGIN_BUTTON)
         

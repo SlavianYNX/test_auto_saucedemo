@@ -6,7 +6,7 @@ class DataUser:
     password = "secret_sauce"
     invalid_password = "invalid_password"
     blockin_user = "locked_out_user"
-    glith_user = "performance_glitch_user"
+    glitch_user = "performance_glitch_user"
     
 class DataUrl:
         

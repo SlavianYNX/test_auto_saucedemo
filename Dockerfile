@@ -1,5 +1,4 @@
 FROM python:3.10
-
 # Установка системных зависимостей и Google Chrome
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \

@@ -26,7 +26,6 @@ class TestLoginPage:
         assert base.check_element(AuthLocators.MESSAGE_ERROR) 
         assert base.get_text_element(AuthLocators.MESSAGE_ERROR) == DataMessages.ERROR_PASSWORD
      
-       
     @allure.title("Логин с заблокированным пользователем")
     def test_locked_out_user(self, driver):
         login_page = LoginPage(driver)
@@ -49,7 +48,7 @@ class TestLoginPage:
     def test_login_glith_user(self, driver):
         login_page = LoginPage(driver)
         base = BasePage(driver)
-        login_page.login_glith_user()
+        login_page.login_glitch_user()
         assert login_page.get_current_url() == DataUrl.inventory_url
         assert base.check_element(InventoryLocators.CART)
         assert base.check_element(InventoryLocators.INVENTORY_LIST)
